@@ -1,0 +1,188 @@
+INDEPENDENT CONTRACTOR AGREEMENT
+
+This Independent Contractor Agreement ("Agreement") is entered into as of October 1, 2024 ("Effective Date"), by and between:
+
+Acme Labs Private Limited, a company incorporated under the laws of India, having its registered office at 42 Park Street, Kolkata, West Bengal 700016, India ("Company" or "Client"),
+
+and
+
+Alex Morgan, an individual residing at 15 Salt Lake Sector V, Kolkata, West Bengal 700091, India ("Contractor").
+
+Collectively referred to as the "Parties" and individually as a "Party."
+
+RECITALS
+
+WHEREAS, the Company desires to engage the Contractor to provide certain professional services as described herein; and
+
+WHEREAS, the Contractor agrees to provide such services subject to the terms and conditions of this Agreement;
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements set forth herein, the Parties agree as follows:
+
+SECTION 1. ENGAGEMENT AND SCOPE OF WORK
+
+1.1 The Company hereby engages the Contractor as an independent contractor to provide software development, technical consulting, and related professional services ("Services") as described in Exhibit A attached hereto.
+
+1.2 The Contractor shall perform the Services in a professional and workmanlike manner, consistent with industry standards and in accordance with the specifications provided by the Company.
+
+1.3 The Contractor shall devote sufficient time and attention to the performance of the Services as reasonably necessary.
+
+SECTION 2. TERM AND DURATION
+
+2.1 This Agreement shall commence on the Effective Date and shall continue for a period of twelve (12) months, unless earlier terminated in accordance with the provisions of this Agreement ("Term").
+
+2.2 Upon expiration of the initial Term, this Agreement shall automatically renew for successive periods of twelve (12) months each, unless either Party provides written notice of non-renewal at least thirty (30) days prior to the expiration of the then-current Term.
+
+SECTION 3. INDEPENDENT CONTRACTOR STATUS
+
+3.1 The Contractor is an independent contractor and is not an employee, agent, partner, or joint venturer of the Company. Nothing in this Agreement shall be construed to create an employment relationship between the Parties.
+
+3.2 The Contractor shall be solely responsible for all taxes, insurance, and statutory obligations arising from the performance of Services under this Agreement.
+
+3.3 The Contractor shall not be entitled to any employment benefits, including but not limited to health insurance, retirement plans, paid leave, or other benefits provided to employees of the Company.
+
+SECTION 4. COMPENSATION AND PAYMENT
+
+4.1 The Company shall pay the Contractor a monthly fee of INR 75,000 (Indian Rupees Seventy-Five Thousand) for the Services rendered during each calendar month ("Monthly Fee").
+
+4.2 The Contractor shall submit an invoice to the Company on or before the 5th day of each calendar month for Services rendered during the preceding month.
+
+4.3 The Company shall make payment within fifteen (15) days of receipt of a valid and undisputed invoice.
+
+4.4 All payments shall be made via electronic bank transfer to the account designated by the Contractor in writing.
+
+4.5 The Monthly Fee is inclusive of all expenses incurred by the Contractor in the performance of Services, unless otherwise agreed in writing by the Parties.
+
+SECTION 5. INTELLECTUAL PROPERTY
+
+5.1 All work product, inventions, discoveries, designs, code, documentation, materials, and any other deliverables created, developed, conceived, or reduced to practice by the Contractor in connection with the Services, whether alone or jointly with others, during the Term of this Agreement ("Work Product"), shall be the sole and exclusive property of the Company.
+
+5.2 The Contractor hereby irrevocably assigns and transfers to the Company all right, title, and interest in and to the Work Product, including all intellectual property rights, copyrights, patents, trade secrets, and any other proprietary rights therein.
+
+5.3 The Contractor further assigns to the Company all right, title, and interest in any pre-existing intellectual property, tools, libraries, frameworks, or methodologies owned by the Contractor that are incorporated into or used in connection with the Work Product ("Pre-Existing IP"). The Company shall have an unrestricted, perpetual, irrevocable, worldwide, royalty-free license to use, modify, distribute, and sublicense such Pre-Existing IP.
+
+5.4 The Contractor agrees to execute any documents and take any actions reasonably requested by the Company to perfect, protect, or enforce the Company's rights in the Work Product.
+
+SECTION 6. CONFIDENTIALITY
+
+6.1 The Contractor acknowledges that, in the course of performing the Services, the Contractor may have access to confidential and proprietary information of the Company, including but not limited to business plans, financial data, customer lists, technical specifications, trade secrets, marketing strategies, and product roadmaps ("Confidential Information").
+
+6.2 The Contractor shall not, during the Term of this Agreement and for a period of five (5) years following its termination or expiration, disclose, publish, or otherwise reveal any Confidential Information to any third party without the prior written consent of the Company.
+
+6.3 The Contractor shall use the Confidential Information solely for the purpose of performing the Services and shall take all reasonable measures to protect the confidentiality thereof.
+
+6.4 The obligations of confidentiality shall not apply to information that: (a) is or becomes publicly available through no fault of the Contractor; (b) was known to the Contractor prior to disclosure by the Company; (c) is independently developed by the Contractor without use of Confidential Information; or (d) is required to be disclosed by law or court order.
+
+SECTION 7. NON-COMPETITION AND NON-SOLICITATION
+
+7.1 During the Term of this Agreement and for a period of twenty-four (24) months following its termination or expiration, the Contractor shall not, directly or indirectly, engage in, own, manage, operate, control, be employed by, consult for, or participate in any business that competes with the Company within the territory of India.
+
+7.2 During the Term and for a period of eighteen (18) months following termination or expiration, the Contractor shall not directly or indirectly solicit, recruit, or attempt to hire any employee, contractor, or consultant of the Company.
+
+SECTION 8. TERMINATION
+
+8.1 Either Party may terminate this Agreement at any time by providing thirty (30) days' prior written notice to the other Party.
+
+8.2 The Company may terminate this Agreement immediately and without notice if the Contractor: (a) breaches any material provision of this Agreement; (b) becomes insolvent or files for bankruptcy; (c) is convicted of any criminal offense; or (d) engages in conduct that is detrimental to the Company's reputation or interests.
+
+8.3 Upon termination or expiration of this Agreement, the Contractor shall: (a) immediately cease all work; (b) return all Company property, documents, and materials; (c) deliver all Work Product completed or in progress; and (d) provide a final invoice for Services rendered through the date of termination.
+
+8.4 Termination of this Agreement shall not affect the rights and obligations of the Parties that have accrued prior to the date of termination, including the provisions regarding Intellectual Property, Confidentiality, Non-Competition, and Indemnification, which shall survive termination.
+
+SECTION 9. WARRANTIES AND REPRESENTATIONS
+
+9.1 The Contractor represents and warrants that: (a) the Contractor has the right, power, and authority to enter into this Agreement and perform the obligations hereunder; (b) the Services shall be performed in a professional manner consistent with industry standards; (c) the Work Product shall be original and shall not infringe upon the intellectual property rights of any third party; and (d) the Contractor is not subject to any agreement that would prevent the performance of obligations under this Agreement.
+
+9.2 THE COMPANY MAKES NO WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE, WITH RESPECT TO ANY MATERIALS OR INFORMATION PROVIDED TO THE CONTRACTOR.
+
+SECTION 10. INSURANCE
+
+10.1 The Contractor shall, at the Contractor's own expense, maintain professional liability insurance with coverage of not less than INR 25,00,000 (Indian Rupees Twenty-Five Lakhs) per occurrence throughout the Term of this Agreement and for a period of twelve (12) months following its termination.
+
+10.2 The Contractor shall provide evidence of such insurance coverage to the Company upon request.
+
+SECTION 11. DATA PROTECTION
+
+11.1 The Contractor shall comply with all applicable data protection and privacy laws, including but not limited to the Digital Personal Data Protection Act, 2023, and any rules or regulations promulgated thereunder.
+
+11.2 The Contractor shall implement appropriate technical and organizational measures to protect any personal data processed in connection with the Services.
+
+11.3 The Contractor shall not transfer personal data outside of India without the prior written consent of the Company.
+
+SECTION 12. PAYMENT DISPUTES AND LATE FEES
+
+12.1 In the event of a dispute regarding any invoice, the Company shall notify the Contractor in writing within ten (10) days of receipt of the invoice, specifying the nature of the dispute. The Parties shall use reasonable efforts to resolve any such dispute within thirty (30) days.
+
+12.2 Undisputed amounts shall be paid within thirty (30) days of the invoice date. Late payments shall bear interest at the rate of 1.5% per month or the maximum rate permitted by applicable law, whichever is less.
+
+12.3 The Contractor reserves the right to suspend Services upon fifteen (15) days' written notice if any undisputed payment remains outstanding for more than forty-five (45) days.
+
+SECTION 13. LIMITATION OF LIABILITY
+
+13.1 IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING OUT OF OR RELATED TO THIS AGREEMENT, REGARDLESS OF THE THEORY OF LIABILITY.
+
+13.2 Notwithstanding the foregoing, the limitations set forth in Section 13.1 shall not apply to: (a) breaches of the Confidentiality provisions; (b) breaches of the Intellectual Property provisions; (c) the Contractor's indemnification obligations; or (d) willful misconduct or gross negligence.
+
+SECTION 14. INDEMNIFICATION
+
+14.1 The Contractor shall indemnify, defend, and hold harmless the Company, its officers, directors, employees, agents, successors, and assigns from and against any and all claims, damages, losses, liabilities, costs, and expenses (including reasonable attorneys' fees) arising out of or relating to: (a) the Contractor's breach of any representation, warranty, or obligation under this Agreement; (b) the Contractor's negligent or willful acts or omissions; (c) any claim that the Work Product infringes the intellectual property rights of any third party; or (d) the Contractor's failure to comply with applicable laws.
+
+14.2 The Company shall notify the Contractor promptly of any claim subject to indemnification. The Contractor shall have the right to control the defense of any such claim, provided that the Company shall have the right to participate in the defense at its own expense.
+
+SECTION 15. GENERAL PROVISIONS
+
+15.1 Governing Law. This Agreement shall be governed by and construed in accordance with the laws of the State of West Bengal, India, without regard to its conflict of laws principles.
+
+15.2 Dispute Resolution. Any dispute arising out of or in connection with this Agreement shall be resolved through binding arbitration in accordance with the Arbitration and Conciliation Act, 1996, as amended. The arbitration shall be conducted in Kolkata, India, by a sole arbitrator mutually agreed upon by the Parties.
+
+15.3 Entire Agreement. This Agreement constitutes the entire agreement between the Parties with respect to the subject matter hereof and supersedes all prior and contemporaneous agreements, understandings, negotiations, and discussions.
+
+15.4 Amendments. This Agreement may be amended or modified only by a written instrument signed by both Parties. Notwithstanding the foregoing, the Company reserves the right to update the operational guidelines and project specifications referenced in Exhibit A from time to time, with such updates becoming effective upon fourteen (14) days' written notice to the Contractor.
+
+15.5 Notices. All notices required or permitted under this Agreement shall be in writing and shall be deemed delivered when: (a) delivered personally; (b) sent by registered mail or courier to the addresses set forth above; or (c) sent by email to the designated email addresses of the Parties, provided that confirmation of receipt is obtained.
+
+15.6 Force Majeure. Neither Party shall be liable for any failure or delay in performance due to circumstances beyond its reasonable control, including but not limited to natural disasters, acts of government, war, terrorism, pandemic, or failure of telecommunications infrastructure.
+
+15.7 Severability. If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.
+
+15.8 Waiver. The failure of either Party to enforce any provision of this Agreement shall not be construed as a waiver of such provision or the right to enforce it at a later time.
+
+15.9 Assignment. The Contractor shall not assign or transfer this Agreement or any rights or obligations hereunder without the prior written consent of the Company. The Company may assign this Agreement to any successor or affiliate without the Contractor's consent.
+
+15.10 Survival. The provisions of Sections 5, 6, 7, 13, 14, and 15 shall survive the termination or expiration of this Agreement.
+
+15.11 Counterparts. This Agreement may be executed in counterparts, each of which shall be deemed an original, and all of which together shall constitute one and the same agreement.
+
+15.12 Termination Notice for Renewal. Notwithstanding Section 2.2, either Party may provide written notice of intent not to renew this Agreement no later than fourteen (14) days prior to the expiration of the then-current Term.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.
+
+
+ACME LABS PRIVATE LIMITED
+
+By: _________________________
+Name: Rajesh Sharma
+Title: Chief Executive Officer
+Date: October 1, 2024
+
+
+CONTRACTOR
+
+By: _________________________
+Name: Alex Morgan
+Date: October 1, 2024
+
+
+EXHIBIT A — SCOPE OF WORK
+
+The Contractor shall provide the following Services:
+
+1. Full-stack software development for the Company's web and mobile applications.
+2. Technical architecture design and code review.
+3. Database design and optimization.
+4. API development and integration with third-party services.
+5. Technical documentation and knowledge transfer.
+6. Participation in sprint planning, daily standups, and retrospectives.
+7. Bug fixing and maintenance of existing applications.
+8. Performance optimization and security auditing.
+
+The Contractor shall be available for a minimum of 160 hours per month during normal business hours (Monday through Friday, 9:00 AM to 6:00 PM IST), unless otherwise agreed in writing.

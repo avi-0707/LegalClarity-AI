@@ -1,0 +1,1 @@
+"""LegalClarity AI — Backend Application."""
