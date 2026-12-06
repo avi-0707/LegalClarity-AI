@@ -1,8 +1,8 @@
 # LegalClarity AI
 
 <p>
-  <img src="https://img.shields.io/badge/OBSIDIAN_SIGNAL-111315?style=for-the-badge&labelColor=111315" alt="Obsidian Signal"/>
-  <img src="https://img.shields.io/badge/ACCENT-D7FF64?style=for-the-badge&labelColor=111315" alt="Accent"/>
+  <img src="https://img.shields.io/badge/OBSIDIAN_SIGNAL-101010?style=for-the-badge&labelColor=101010" alt="Obsidian Signal"/>
+  <img src="https://img.shields.io/badge/ACCENT-E5E5E5?style=for-the-badge&labelColor=101010" alt="Accent"/>
 </p>
 
 > **Legal documents shouldn't require a law degree.**
