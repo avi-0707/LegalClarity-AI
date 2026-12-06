@@ -1,4 +1,9 @@
-# ⚖️ LegalClarity AI
+# LegalClarity AI
+
+<p>
+  <img src="https://img.shields.io/badge/OBSIDIAN_SIGNAL-111315?style=for-the-badge&labelColor=111315" alt="Obsidian Signal"/>
+  <img src="https://img.shields.io/badge/ACCENT-D7FF64?style=for-the-badge&labelColor=111315" alt="Accent"/>
+</p>
 
 > **Legal documents shouldn't require a law degree.**
 
@@ -948,7 +953,7 @@ Contributions, ideas, issues, and improvements are welcome.
 
 # 📄 License
 
-Add the project's chosen license here before publishing the repository.
+The repository currently does not document a confirmed license. Check the repository's license file and choose an explicit license before accepting external contributions.
 
 ---
 
